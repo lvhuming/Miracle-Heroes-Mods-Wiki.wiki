@@ -312,5 +312,24 @@ Restart the game to see the Mod.
 * `DT_WeaponAtt`: Weapon attributes.
 * `DT_WorldAtt`: World attributes.
 
+
+# Game Lifecycle
+* `BP_WorldManager`: Responsible for managing the start and end of waves.
+* `BP_CreateManager`: Manager before the game starts.
+* `BP_SpawnEnemyTimer`: Enemy spawner.
+* `BP_SpawnRandom`: Generation of bosses and leaders.
+* `BP_CheckKillBox`: Responsible for managing characters that fall off the map.
+
+* `BP_Inventory`: Player's inventory, can be overridden and rewritten.
+* `BP_ToolSystem`: Player's refreshing and crafting system, can be overridden and rewritten.
+  Reference for rewriting can be found in the `BP_Warrior_Tribe` hero.
+
+## Game Interfaces
+* `BPI_World`: You can execute the code you want during the game's lifecycle.
+![image](https://github.com/user-attachments/assets/755bfb3f-b9c7-4dfc-b7d2-1573066880d6)
+
+![image](https://github.com/user-attachments/assets/5e8e0a48-4d06-4fc5-893f-9fe7045ce3a2)
+
+
 # FAQ
 Unable to package correctly. Please ensure that plugins are enabled in the project. If still unable to package correctly, try deleting the `Saved` folder.
