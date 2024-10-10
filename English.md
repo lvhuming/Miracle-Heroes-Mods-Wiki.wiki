@@ -2,7 +2,7 @@
 **The Mod development tutorial includes:**
 * [Preface](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#preface)
 * [Installation Environment](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#installation-environment)
-* [Mod Introduction](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#mod%E7%AE%80%E4%BB%8B)
+* [Mod Introduction](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#mod-introduction)
 * [Share Mod](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#%E5%88%86%E4%BA%ABmod)
 
 ## Preface
