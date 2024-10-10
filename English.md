@@ -1,6 +1,6 @@
 ## Welcome to the Miracle Heroes Mod Development Wiki!
 **The Mod development tutorial includes:**
-* [Preface](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#%E5%89%8D%E8%A8%80)
+* [Preface](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#preface)
 * [Installation Environment](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#%E5%AE%89%E8%A3%85%E7%8E%AF%E5%A2%83)
 * [Mod Introduction](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#mod%E7%AE%80%E4%BB%8B)
 * [Share Mod](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#%E5%88%86%E4%BA%ABmod)
