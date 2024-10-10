@@ -3,7 +3,7 @@
 * [Preface](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#preface)
 * [Installation Environment](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#installation-environment)
 * [Mod Introduction](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#mod-introduction)
-* [Share Mod](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/%E4%B8%AD%E6%96%87#%E5%88%86%E4%BA%ABmod)
+* [Share Mod](https://github.com/lvhuming/Miracle-Heroes-Mods-Wiki/wiki/English#share-mod)
 
 ## Preface
 《Miracle Heroes》is developed using Unreal Engine 5.4.4. In the Mod project, we have opened up 70% of the content, allowing players to access and create mods according to their needs.
