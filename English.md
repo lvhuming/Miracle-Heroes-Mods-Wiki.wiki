@@ -16,6 +16,8 @@ Download the Unreal Engine (version 5.4.4) from [EPIC](https://store.epicgames.c
 
 Download the Mod project on Steam.
 
+<img src="https://github.com/user-attachments/assets/0096c5cc-ae3a-4bcb-88da-a7f1582be214" width="50%">
+
 Double-click `AnimalBrothers.uproject` to open the Mod project.
 
 # Mod Introduction
