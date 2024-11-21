@@ -121,6 +121,7 @@ All heroes inherit from `BP_MainCharacter` (/Game/Blueprints/Character/Main/BP_M
 
 ### Define Hero Attributes
 1. Create a new Actor in the plugin directory that inherits from `BP_MainCharacter`.
+
 2. Define the hero's attributes:
    * `HeroDetails.HeroName`: Hero's name.
    * `HeroDetails.briefintroduction`: Hero title.
