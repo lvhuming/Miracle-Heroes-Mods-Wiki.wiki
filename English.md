@@ -224,6 +224,7 @@ There are different types of enemies:
 * `BP_Enemy_Sprint`: Charges the player.
 
 1. Create an Actor in the plugin directory that inherits from one of these types.
+
 2. Create a new object pool for the enemy.
 ![image](https://github.com/user-attachments/assets/74fba3c7-9755-4e26-be7a-03251aec0c1c)
 ![image](https://github.com/user-attachments/assets/7dd64dc8-746b-417d-9bf5-3d482f0f526f)
