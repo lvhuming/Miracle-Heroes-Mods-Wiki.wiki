@@ -276,6 +276,10 @@ There are different types of enemies:
 Set the Mod status to Active to activate it.
 ![image](https://github.com/user-attachments/assets/7add336b-e668-47ce-83c1-66aada3b5e3d)
 
+In the game, you can press Alt+Shift+O to open the test menu
+
+![image](https://github.com/user-attachments/assets/46c8a314-dfa0-4abf-aeb8-53fe97402f8a)
+
 ## Begin Mod Packaging
 1. Click to open the packaging interface.
 ![image](https://github.com/user-attachments/assets/6518891a-99e0-4b42-9433-4c1e72e9b383)
