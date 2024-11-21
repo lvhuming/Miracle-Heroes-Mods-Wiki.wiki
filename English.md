@@ -61,6 +61,7 @@ All items in the game are based on `BP_ToolBase` (/Game/Blueprints/Items/Tools/B
 
 ## How to Define New Weapons?
 All weapons in the game are based on `BP_WeaponBase` (/Game/Blueprints/Items/Weapons/BP_WeaponBase).
+
 There are separate base classes for melee and ranged weapons (most cases inherit from these two classes).
 * Melee Weapons: `BP_WeaponMelee` (/Game/Blueprints/Items/Weapons/BP_WeaponMelee).
 * Ranged Weapons: `BP_WeaponRemoteBase` (/Game/Blueprints/Items/Weapons/BP_WeaponRemoteBase).
