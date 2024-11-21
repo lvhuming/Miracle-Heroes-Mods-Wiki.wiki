@@ -308,31 +308,64 @@ Copy the Mod files to the game's Mod directory (`AnimalBrothers\Content\Paks\Mod
 
 Restart the game to see the Mod.
 
-## Attributes Introduction
-* `DT_CharacterAtt`: Attributes of the player character.
-* `DT_EnemyAtt`: Enemy attributes.
-* `DT_WeaponAtt`: Weapon attributes.
-* `DT_WorldAtt`: World attributes.
+## Attributes Overview
+`Content/Blueprints/Datas/` : File Location
 
+* `DT_CharacterAtt`: Player character attributes
+* `DT_EnemyAtt`: Enemy attributes
+* `DT_WeaponAtt`: Weapon attributes
+* `DT_WorldAtt`: World attributes
 
-# Game Lifecycle
-* `BP_WorldManager`: Responsible for managing the start and end of waves.
-* `BP_CreateManager`: Manager before the game starts.
-* `BP_SpawnEnemyTimer`: Enemy spawner.
-* `BP_SpawnRandom`: Generation of bosses and leaders.
-* `BP_CheckKillBox`: Responsible for managing characters that fall off the map.
+# Lifecycle in the Game
+`Content/Blueprints/Manager/` : File Location
 
-* `BP_Inventory`: Player's inventory, can be overridden and rewritten.
-* `BP_ToolSystem`: Player's refreshing and crafting system, can be overridden and rewritten.
-  Reference for rewriting can be found in the `BP_Warrior_Tribe` hero.
+* `BP_WorldManager`: Manages the start and end of waves
+* `BP_CreateManager`: Pre-game creation manager
+* `BP_SpawnEnemyTimer`: Enemy spawner
+* `BP_SpawnRandom`: Boss and leader generator
+* `BP_CheckKillBox`: Manages characters falling out of the map
 
-## Game Interfaces
-* `BPI_World`: You can execute the code you want during the game's lifecycle.
+* `BP_Inventory`: Player's inventory, can be overridden and customized
+* `BP_ToolSysteam`: Player refresh and synthesis system, can be overridden and customized
+  * For reference, see the `BP_Warrior_Tribe` hero.
+
+## In-Game Interfaces
+* `BPI_World`: Enables the execution of custom code during the game lifecycle
 
 ![image](https://github.com/user-attachments/assets/755bfb3f-b9c7-4dfc-b7d2-1573066880d6)
 
 ![image](https://github.com/user-attachments/assets/5e8e0a48-4d06-4fc5-893f-9fe7045ce3a2)
 
+# Project Directory Structure
+![image](https://github.com/user-attachments/assets/c10b992d-a61f-434e-8c85-bc1d70f049fb)
+
+- `Content/`
+  - `Blueprints/`
+    - `Character/`
+      - `Enemy/`: Definitions for all enemies
+      - `Main/`: Definitions for all heroes
+    - `Items/`: Definitions for all items
+      - `Armors/`: Equipment items
+      - `Tools/`: Usable items
+      - `Weapons/`: Weapon items
+    - `UMG/`: All UI elements
+
+  - `EditorTools/`: Data tables are written into actors via `WBP_CreateActor`
+    - `Data/`: All item data
+      - `DT_ArmorInfo`: Equipment data table
+      - `DT_EnemyInfoTable`: Enemy data table
+      - `DT_HeroInfo`: Hero data table
+      - `DT_ToolInfo`: Tool data table
+      - `DT_WeaponInfo`: Weapon data table
+
+  - `Level/`: Map files
+    - `LevelSettings/`: Map enemy spawn configurations
+      - `Temple/`: Endless enemy spawn definitions for difficulty levels 0-5
 
 # FAQ
-Unable to package correctly. Please ensure that plugins are enabled in the project. If still unable to package correctly, try deleting the `Saved` folder.
+## Cannot Package Correctly
+If the project cannot package correctly, ensure the plugin is enabled in the project. If the issue persists, try deleting the `Saved` folder.
+
+## Cannot Find the Created Mod?
+Ensure the plugin is enabled.
+![image](https://github.com/user-attachments/assets/47fb2e0d-fed8-4ce7-ace4-9996a376d1d5)
