@@ -36,6 +36,7 @@ Double-click `AnimalBrothers.uproject` to open the Mod project.
 
 ## How to Define New Items?
 All items in the game are based on `BP_ToolBase` (/Game/Blueprints/Items/Tools/BP_ToolBase).
+
 1. Create a new Actor in the plugin directory that inherits from `BP_ToolBase`.
 
 <img src="https://github.com/user-attachments/assets/1065d882-4787-4a1d-b6e5-eda78abf71c8" width="50%">
