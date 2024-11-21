@@ -14,7 +14,7 @@ Download the Unreal Engine (version 5.4.4) from [EPIC](https://store.epicgames.c
 <img src="https://github.com/user-attachments/assets/4a0e0b57-ea2d-4eb2-bf85-460ffff33a91" width="50%">
 <img src="https://github.com/user-attachments/assets/f33e45cb-5407-42bd-8f83-86859addf8a9" width="50%">
 
-Download the Mod project on Steam.(If the ModKit is not visible, you may need to enable tools in the categories section by checking the relevant option.)
+Download the Mod project on Steam.   (If the ModKit is not visible, you may need to enable tools in the categories section by checking the relevant option.)
 
 <img src="https://github.com/user-attachments/assets/0096c5cc-ae3a-4bcb-88da-a7f1582be214" width="50%">
 
