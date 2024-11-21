@@ -350,6 +350,7 @@ Restart the game to see the Mod.
       - `Tools/`: Usable items
       - `Weapons/`: Weapon items
     - `UMG/`: All UI elements
+    - `Interface/`: Definitions for all interfaces
 
   - `EditorTools/`: Data tables are written into actors via `WBP_CreateActor`
     - `Data/`: All item data
