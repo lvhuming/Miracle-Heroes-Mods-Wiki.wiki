@@ -381,3 +381,6 @@ If the project cannot package correctly, ensure the plugin is enabled in the pro
 ## Cannot Find the Created Mod?
 Ensure the plugin is enabled.
 ![image](https://github.com/user-attachments/assets/47fb2e0d-fed8-4ce7-ace4-9996a376d1d5)
+
+## Note that Mod will only package the contents of the plugin directory
+Note that Mods only package the content in the plugin directory, so any modifications made to the content in the project file will not take effect
