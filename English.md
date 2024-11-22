@@ -231,7 +231,7 @@ There are different types of enemies:
 ![image](https://github.com/user-attachments/assets/74fba3c7-9755-4e26-be7a-03251aec0c1c)
 ![image](https://github.com/user-attachments/assets/7dd64dc8-746b-417d-9bf5-3d482f0f526f)
 
-3. Configure enemy generation in `DT_TempleLevelSettings_00`.
+3. Copy the previous monster data table,Configure enemy generation in `DT_TempleLevelSettings_00`.
 ![image](https://github.com/user-attachments/assets/32fe4399-ff8b-48b9-b5aa-8cb9069a4299)
 
 * `EnemyPool`: Enemy object pool.
