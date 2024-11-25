@@ -384,3 +384,12 @@ Ensure the plugin is enabled.
 
 ## Note that Mod will only package the contents of the plugin directory
 Note that Mods only package the content in the plugin directory, so any modifications made to the content in the project file will not take effect
+
+## How to add GamePlayTag correctly?
+1. Create a new data table in the plugin directory, inheriting from GameplayTagTableRow
+
+![image]( https://github.com/user-attachments/assets/b28aa874-9ad1-4c70-9f8e-ca606889b723 )
+
+2. Add data tables in project settings
+
+![image]( https://github.com/user-attachments/assets/9a7b4ae2-c144-4a65-8cfa-27e939ec0f4f )
