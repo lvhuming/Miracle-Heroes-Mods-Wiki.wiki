@@ -156,6 +156,7 @@ In GameFeature, add the following configuration (add to `BP_CreateManager`).
 
 ## How to Add New Levels?
 New levels should start by copying `ExampleLevel` (/Game/Level/ExampleLevel) into the plugin directory.
+
 `PostProcessVolume`: Must add `Post` label (otherwise the graphics settings system cannot recognize it).
 
 <img src="https://github.com/user-attachments/assets/7514d6e9-1ecd-47e3-ac51-4236e7a1926f" width="60%">
