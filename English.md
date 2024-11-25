@@ -307,7 +307,7 @@ Ensure the Steam client is open before uploading.
 Upload attribute instructions:
 
 * `FileID`: Steam's item ID. Set to empty to create a new Mod; to update a Mod, fill in the existing ID.
-* `ItemPreviewIMG`: Preview image of the Steam Mod.
+* `ItemPreviewIMG`: Preview image of the Steam Mod.(Jpg or PNG of 512X512 is less than 1MB)
 * `Visibility`: Whether the Mod is publicly visible.
 * `ItemTags`: Tags for the Mod (separated by commas).
 * To make the Mod visible, you must agree to the Workshop terms.
