@@ -302,7 +302,7 @@ The Mod files will be saved in the `\AnimalBrothers\Saved\Mods` directory.
 ## Share Mod
 ### Upload to Steam Workshop
 
-Ensure the Steam client is open before uploading.
+Before uploading, please ensure that the Steam client is open and open UGC.exe to upload items
 ![image](https://github.com/user-attachments/assets/16102837-f7fe-46ac-ac47-4381e9e35c04)
 
 Upload attribute instructions:
