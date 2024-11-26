@@ -305,6 +305,9 @@ The Mod files will be saved in the `\AnimalBrothers\Saved\Mods` directory.
 Before uploading, please ensure that the Steam client is open and open UGC.exe to upload items
 ![image](https://github.com/user-attachments/assets/16102837-f7fe-46ac-ac47-4381e9e35c04)
 
+![image](https://github.com/user-attachments/assets/7ad42323-fcbd-4ea1-b788-030b16dfd0f9)
+
+
 Upload attribute instructions:
 
 * `FileID`: Steam's item ID. Set to empty to create a new Mod; to update a Mod, fill in the existing ID.
