@@ -147,6 +147,10 @@ All heroes inherit from `BP_MainCharacter` (/Game/Blueprints/Character/Main/BP_M
    * `Add Weapon Probability By ItemTag`: Probability of finding weapons influenced by tags.
    ![image](https://github.com/user-attachments/assets/e88889b2-c13e-4cb3-a708-27f6d8177eb7)
 
+
+Note that the attribute ID of the hero must be regenerated, otherwise in multiplayer games, the hero cannot be initialized
+![image](https://github.com/user-attachments/assets/21607f8f-eda3-4415-a8f5-630742dbc8fd)
+
 ### Add Hero to Selection List?
 Create a new Component and add the following logic.
 ![image](https://github.com/user-attachments/assets/a3f6e2ed-604a-415c-9c55-27d78a16d0b8)
