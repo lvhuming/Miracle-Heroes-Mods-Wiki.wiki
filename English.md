@@ -401,3 +401,10 @@ Note that Mods only package the content in the plugin directory, so any modifica
 2. Add data tables in project settings
 
 ![image]( https://github.com/user-attachments/assets/9a7b4ae2-c144-4a65-8cfa-27e939ec0f4f )
+
+## How to debug mods. View running logs?
+
+Switch Steam to the ModDebug branch. This branch is packaged using the beta version, and the logs can be seen in the directory
+
+![image](https://github.com/user-attachments/assets/1920fea8-b926-4394-b61c-17b357719f38)
+
