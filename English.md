@@ -31,7 +31,7 @@ Double-click `AnimalBrothers.uproject` to open the Mod project.
 
 ![image](https://github.com/user-attachments/assets/a3ccb205-eece-473c-b6b1-7fc197d85446)
 
-2. You can find the newly created plugin in the Plugins directory and set its initial state to Registered. All resources used by the Mod should be placed in this plugin directory afterward.
+2. You can find the newly created plugin in the Plugins directory and set its initial state to Active. All resources used by the Mod should be placed in this plugin directory afterward.
 ![image](https://github.com/user-attachments/assets/bfe612ce-736f-4c30-8802-766bdf820b3c)
 
 3. Congratulations, your first Mod plugin has been successfully created!
