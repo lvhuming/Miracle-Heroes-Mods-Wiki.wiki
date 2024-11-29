@@ -216,10 +216,12 @@ Mutations will call `init` upon being generated or loaded.
 
 ### Add Mutation to Random List
 Create a new Component and add the following logic.
+
 ![image](https://github.com/user-attachments/assets/08acbc3c-4ebf-4188-8d83-01b730eda351)
 
-In `GameFeature`, add the following configuration (add to `BP_CreateManager`).
-![image](https://github.com/user-attachments/assets/c77c162a-3c83-44dc-873f-3f8e0cd95e2c)
+In `GameFeature`, add the following configuration (add to `BP_WorldManager`).
+
+![image](https://github.com/user-attachments/assets/60f0ee85-ceb4-43ef-99a9-9e147ee1e83a)
 
 ## How to Add New Enemies?
 All enemies inherit from `BP_EnemyBase` (/Game/Blueprints/Character/Enemy/BP_EnemyBase).
