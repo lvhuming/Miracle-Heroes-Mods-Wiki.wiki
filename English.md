@@ -23,6 +23,8 @@ Download the Mod project on Steam.
 
 Double-click `AnimalBrothers.uproject` to open the Mod project.
 
+You can also download ModKit through SteamCMD. Specific steps: https://steamcommunity.com/app/3095600/discussions/0/594008672803430311/
+
 # Mod Introduction
 ## How to Create a Mod?
 1. First, create a new plugin and name your GameFeature (it's best not to duplicate names with other mods, preferably consistent with the Mod name).
